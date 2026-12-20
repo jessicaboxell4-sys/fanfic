@@ -1,10 +1,10 @@
 {
   "status": "fail",
-  "updated_at": "2026-12-19T09:14:25Z",
+  "updated_at": "2026-12-20T09:23:12Z",
   "last_event": "confirmed_failure",
   "note": "Production smoke canary failed twice (initial + 15-min retry). Agent should investigate.",
-  "upstream_run_url": "https://github.com/jessicaboxell4-sys/fanfic/actions/runs/50467956944",
-  "retry_run_url": "https://github.com/jessicaboxell4-sys/fanfic/actions/runs/50467993585",
+  "upstream_run_url": "https://github.com/jessicaboxell4-sys/fanfic/actions/runs/50605526608",
+  "retry_run_url": "https://github.com/jessicaboxell4-sys/fanfic/actions/runs/50605562613",
   "passed": 0,
   "total": 0,
   "tail": ">> No backend at https://shelfsort.com, starting one...\n!! Backend did not start in 30s \u2014 log tail:\n/opt/hostedtoolcache/Python/3.11.18/x64/bin/python: No module named uvicorn\n"
